@@ -1,0 +1,50 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+	<ui:VisualElement name="aid-category-details" class="aid-category-details">
+		<ui:VisualElement class="aid-category-details__header">
+			<ui:VisualElement class="aid-category-details__title-row">
+				<ui:Label name="aid-category-details__title" class="aid-category-details__title" />
+				<ui:VisualElement name="aid-category-details__deleted" class="aid-category-details__deleted aid-category-details__deleted--hidden" tooltip="Deleted. Its ID stays reserved and is never issued again.">
+					<ui:Image name="aid-category-details__deleted-icon" class="aid-category-details__deleted-icon" />
+					<ui:Label class="aid-category-details__deleted-text" text="Deleted" />
+				</ui:VisualElement>
+			</ui:VisualElement>
+			<ui:VisualElement class="aid-category-details__row">
+				<ui:Label class="aid-category-details__row-label" text="Kind" />
+				<ui:Label name="aid-category-details__kind" class="aid-category-details__row-value" />
+			</ui:VisualElement>
+			<ui:VisualElement class="aid-category-details__row">
+				<ui:Label class="aid-category-details__row-label" text="Namespace" />
+				<ui:Label name="aid-category-details__namespace" class="aid-category-details__row-value" />
+			</ui:VisualElement>
+			<ui:VisualElement class="aid-category-details__row aid-category-details__row--hidden">
+				<ui:Label class="aid-category-details__row-label" text="State" tooltip="Whether generated code still keeps an obsolete class for this deleted category and whether its class name stays reserved." />
+				<ui:Label name="aid-category-details__state" class="aid-category-details__row-value" />
+			</ui:VisualElement>
+			<ui:VisualElement class="aid-category-details__row aid-category-details__row--hidden">
+				<ui:Label class="aid-category-details__row-label" text="Old names" tooltip="Obsolete classes that generated code keeps for old code, and class names reserved for this category. Clean up old names removes the obsolete ones." />
+				<ui:Label name="aid-category-details__old-names" class="aid-category-details__row-value" />
+			</ui:VisualElement>
+			<ui:VisualElement class="aid-category-details__row">
+				<ui:Label class="aid-category-details__row-label" text="Category ID" />
+				<ui:Label name="aid-category-details__id" class="aid-category-details__row-value" />
+			</ui:VisualElement>
+			<ui:VisualElement class="aid-category-details__row">
+				<ui:Label class="aid-category-details__row-label" text="Registry" />
+				<ui:Label name="aid-category-details__registry" class="aid-category-details__row-value" />
+			</ui:VisualElement>
+			<ui:VisualElement name="aid-category-details__links" class="aid-category-details__links" />
+		</ui:VisualElement>
+		<uie:Toolbar class="aid-category-details__toolbar">
+			<uie:ToolbarSearchField name="aid-category-details__search" class="aid-category-details__search" tooltip="Filter entries by alias or old name. Type an ID to find that entry." />
+		</uie:Toolbar>
+		<ui:MultiColumnListView name="aid-category-details__entries" class="aid-category-details__entries aid-entry-table" fixed-item-height="20" selection-type="Single" show-alternating-row-backgrounds="ContentOnly">
+			<ui:Columns>
+				<ui:Column name="alias" title="Alias" width="180" stretchable="true" />
+				<ui:Column name="id" title="ID" width="170" />
+				<ui:Column name="old-names" title="Old names" width="160" stretchable="true" />
+				<ui:Column name="state" title="State" width="90" />
+			</ui:Columns>
+		</ui:MultiColumnListView>
+		<ui:Label name="aid-category-details__message" class="aid-category-details__message aid-category-details__message--hidden" />
+	</ui:VisualElement>
+</ui:UXML>

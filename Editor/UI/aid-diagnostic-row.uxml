@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+	<ui:VisualElement name="aid-diagnostic-row" class="aid-diagnostic-row">
+		<ui:Image name="aid-diagnostic-row__icon" class="aid-diagnostic-row__icon" />
+		<ui:VisualElement class="aid-diagnostic-row__body">
+			<ui:Label name="aid-diagnostic-row__header" class="aid-diagnostic-row__header" />
+			<ui:Label name="aid-diagnostic-row__message" class="aid-diagnostic-row__message" />
+		</ui:VisualElement>
+	</ui:VisualElement>
+</ui:UXML>

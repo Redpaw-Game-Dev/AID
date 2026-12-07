@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+	<ui:VisualElement name="aid-diagnostics" class="aid-diagnostics">
+		<uie:Toolbar class="aid-diagnostics__toolbar">
+			<uie:ToolbarToggle name="aid-diagnostics__errors" class="aid-diagnostics__errors" tooltip="Show errors." />
+			<uie:ToolbarToggle name="aid-diagnostics__warnings" class="aid-diagnostics__warnings" tooltip="Show warnings." />
+			<uie:ToolbarSearchField name="aid-diagnostics__search" class="aid-diagnostics__search" tooltip="Filter diagnostics by message, code, file or source." />
+			<ui:VisualElement class="aid-diagnostics__spacer" />
+			<uie:ToolbarButton name="aid-diagnostics__remove-orphans" class="aid-diagnostics__remove-orphans" text="Remove orphaned files…" />
+		</uie:Toolbar>
+		<ui:Label name="aid-diagnostics__note" class="aid-diagnostics__note aid-diagnostics__note--hidden" text="Generation results appear after the next refresh." />
+		<ui:MultiColumnListView name="aid-diagnostics__list" class="aid-diagnostics__list" fixed-item-height="20" selection-type="Single" show-alternating-row-backgrounds="ContentOnly">
+			<ui:Columns>
+				<ui:Column name="severity" title="" width="28" resizable="false" />
+				<ui:Column name="source" title="Source" width="80" />
+				<ui:Column name="location" title="Location" width="220" />
+				<ui:Column name="code" title="Code" width="170" />
+				<ui:Column name="message" title="Message" width="320" stretchable="true" />
+			</ui:Columns>
+		</ui:MultiColumnListView>
+		<ui:Label name="aid-diagnostics__message" class="aid-diagnostics__message aid-diagnostics__message--hidden" />
+	</ui:VisualElement>
+</ui:UXML>

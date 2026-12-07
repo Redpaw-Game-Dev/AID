@@ -1,0 +1,29 @@
+.aid-output-folder-row {
+	margin-bottom: var(--aid-spacing-large);
+}
+
+.aid-output-folder-row__line {
+	flex-direction: row;
+	align-items: center;
+}
+
+.aid-output-folder-row__folder {
+	flex-grow: 1;
+	flex-shrink: 1;
+}
+
+.aid-output-folder-row__browse {
+	margin-left: var(--aid-spacing);
+}
+
+.aid-output-folder-row__clear {
+	margin-left: var(--aid-spacing);
+}
+
+.aid-output-folder-row__message {
+	margin-top: var(--aid-spacing);
+}
+
+.aid-output-folder-row__message--hidden {
+	display: none;
+}

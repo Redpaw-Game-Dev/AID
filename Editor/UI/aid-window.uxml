@@ -1,0 +1,42 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+	<Style src="aid-variables.uss" />
+	<Style src="aid-window.uss" />
+	<Style src="aid-registry-tree.uss" />
+	<Style src="aid-registry-details.uss" />
+	<Style src="aid-category-details.uss" />
+	<Style src="aid-entry-table.uss" />
+	<Style src="aid-diagnostics.uss" />
+	<Style src="aid-diagnostic-row.uss" />
+	<Style src="aid-name-editor.uss" />
+	<Style src="aid-inline-message.uss" />
+	<ui:VisualElement class="aid-variables aid-window">
+		<uie:Toolbar class="aid-window__toolbar">
+			<uie:ToolbarButton name="aid-window__add-category" class="aid-window__action" text="Add category" />
+			<uie:ToolbarButton name="aid-window__add-extension" class="aid-window__action" text="Add extension…" />
+			<uie:ToolbarButton name="aid-window__add-entry" class="aid-window__action" text="Add entry" />
+			<uie:ToolbarButton name="aid-window__rename" class="aid-window__action" text="Rename" />
+			<uie:ToolbarButton name="aid-window__delete" class="aid-window__action" text="Delete" />
+			<uie:ToolbarToggle name="aid-window__show-deleted" class="aid-window__show-deleted" text="Show deleted" tooltip="Show deleted extensions, deleted categories and deleted entries. Their IDs stay reserved and are never issued again." />
+			<ui:VisualElement class="aid-window__toolbar-spacer" />
+			<uie:ToolbarButton name="aid-window__undo" class="aid-window__history" text="Undo" />
+			<uie:ToolbarButton name="aid-window__redo" class="aid-window__history" text="Redo" />
+		</uie:Toolbar>
+		<ui:TwoPaneSplitView name="aid-window__vertical-split" class="aid-window__vertical-split" orientation="Vertical" fixed-pane-index="1" fixed-pane-initial-dimension="180" view-data-key="aid-window__vertical-split">
+			<ui:TwoPaneSplitView name="aid-window__split" class="aid-window__split" orientation="Horizontal" fixed-pane-index="0" fixed-pane-initial-dimension="260" view-data-key="aid-window__split">
+				<ui:VisualElement name="aid-window__tree-pane" class="aid-window__tree-pane">
+					<ui:TreeView name="aid-window__tree" class="aid-window__tree aid-registry-tree" fixed-item-height="20" selection-type="Single" view-data-key="aid-window__tree" />
+					<ui:Label name="aid-window__tree-message" class="aid-window__tree-message aid-window__tree-message--hidden" />
+				</ui:VisualElement>
+				<ui:VisualElement name="aid-window__details" class="aid-window__details">
+					<ui:VisualElement name="aid-window__editor" class="aid-window__editor" />
+					<ui:Label name="aid-window__details-message" class="aid-window__details-message" text="Select a registry or a category to see its details." />
+				</ui:VisualElement>
+			</ui:TwoPaneSplitView>
+			<ui:VisualElement name="aid-window__diagnostics" class="aid-window__diagnostics" />
+		</ui:TwoPaneSplitView>
+		<ui:VisualElement name="aid-window__status" class="aid-window__status aid-window__status--hidden">
+			<ui:Label name="aid-window__status-text" class="aid-window__status-text" />
+			<ui:Button name="aid-window__discard-step" class="aid-window__discard-step aid-window__discard-step--hidden" text="Discard step…" tooltip="Remove this step from AID Undo so older steps can be undone. Asks first, because a discarded step cannot be restored. No file changes." />
+		</ui:VisualElement>
+	</ui:VisualElement>
+</ui:UXML>

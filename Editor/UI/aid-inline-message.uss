@@ -1,0 +1,35 @@
+.aid-inline-message {
+	flex-direction: row;
+	align-items: flex-start;
+	margin-top: var(--aid-spacing);
+	margin-bottom: var(--aid-spacing);
+}
+
+.aid-inline-message--hidden {
+	display: none;
+}
+
+.aid-inline-message__icon {
+	width: var(--aid-icon-size);
+	height: var(--aid-icon-size);
+	flex-shrink: 0;
+	margin-right: var(--aid-spacing);
+}
+
+.aid-inline-message__text {
+	flex-grow: 1;
+	flex-shrink: 1;
+	white-space: normal;
+}
+
+.aid-inline-message__text--error {
+	-unity-font-style: bold;
+}
+
+.aid-inline-message__text--reserved {
+	-unity-font-style: italic;
+}
+
+.aid-inline-message__text--form-change {
+	-unity-font-style: italic;
+}

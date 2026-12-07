@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+	<Style src="aid-variables.uss" />
+	<Style src="aid-picker.uss" />
+	<ui:VisualElement class="aid-variables aid-picker">
+		<uie:Toolbar class="aid-picker__toolbar">
+			<uie:ToolbarSearchField name="aid-picker__search" class="aid-picker__search" tooltip="Search by name, category or ID. Up and Down move, Enter picks, Escape closes." />
+		</uie:Toolbar>
+		<ui:ListView name="aid-picker__list" class="aid-picker__list" selection-type="Single" virtualization-method="FixedHeight" />
+		<ui:Label name="aid-picker__message" class="aid-picker__message aid-picker__message--hidden" />
+		<ui:HelpBox name="aid-picker__note" class="aid-picker__note aid-picker__note--hidden" message-type="Warning" />
+	</ui:VisualElement>
+</ui:UXML>

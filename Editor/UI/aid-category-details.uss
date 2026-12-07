@@ -1,0 +1,105 @@
+.aid-category-details {
+	flex-grow: 1;
+	flex-direction: column;
+}
+
+.aid-category-details--hidden {
+	display: none;
+}
+
+.aid-category-details__header {
+	flex-shrink: 0;
+	padding-top: var(--aid-spacing-large);
+	padding-right: var(--aid-spacing-large);
+	padding-bottom: var(--aid-spacing-large);
+	padding-left: var(--aid-spacing-large);
+}
+
+.aid-category-details__title-row {
+	flex-direction: row;
+	align-items: center;
+	margin-bottom: var(--aid-spacing);
+}
+
+.aid-category-details__title {
+	flex-shrink: 1;
+	font-size: var(--aid-heading-font-size);
+	-unity-font-style: bold;
+	white-space: normal;
+}
+
+.aid-category-details__deleted {
+	flex-direction: row;
+	align-items: center;
+	margin-left: var(--aid-spacing-large);
+}
+
+.aid-category-details__deleted--hidden {
+	display: none;
+}
+
+.aid-category-details__deleted-icon {
+	width: var(--aid-icon-size);
+	height: var(--aid-icon-size);
+}
+
+.aid-category-details__deleted-text {
+	-unity-text-align: middle-left;
+}
+
+.aid-category-details__row {
+	flex-direction: row;
+}
+
+.aid-category-details__row--hidden {
+	display: none;
+}
+
+.aid-category-details__row-label {
+	flex-shrink: 0;
+	width: var(--aid-details-label-width);
+	color: var(--unity-colors-label-text);
+}
+
+.aid-category-details__row-value {
+	flex-grow: 1;
+	flex-shrink: 1;
+	white-space: normal;
+}
+
+.aid-category-details__links {
+	flex-direction: column;
+	align-items: flex-start;
+	margin-top: var(--aid-spacing);
+}
+
+.aid-category-details__links-heading {
+	-unity-font-style: bold;
+	margin-top: var(--aid-spacing);
+}
+
+.aid-category-details__link {
+	margin-left: 0;
+}
+
+.aid-category-details__toolbar {
+	flex-shrink: 0;
+}
+
+.aid-category-details__search {
+	flex-grow: 1;
+	flex-shrink: 1;
+	width: auto;
+}
+
+.aid-category-details__message {
+	white-space: normal;
+	margin-top: var(--aid-spacing-large);
+	margin-right: var(--aid-spacing-large);
+	margin-bottom: var(--aid-spacing-large);
+	margin-left: var(--aid-spacing-large);
+}
+
+.aid-category-details__message--hidden {
+	display: none;
+}

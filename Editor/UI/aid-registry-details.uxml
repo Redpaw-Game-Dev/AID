@@ -1,0 +1,83 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+	<ui:ScrollView name="aid-registry-details" class="aid-registry-details" view-data-key="aid-registry-details">
+		<ui:Label name="aid-registry-details__title" class="aid-registry-details__title" />
+		<ui:VisualElement class="aid-registry-details__commands">
+			<ui:Button name="aid-registry-details__select" class="aid-registry-details__command" text="Select" tooltip="Select the registry file in the Project window." />
+			<ui:Button name="aid-registry-details__open" class="aid-registry-details__command" text="Open file" tooltip="Open the .aid file with its associated application." />
+			<ui:Button name="aid-registry-details__regenerate" class="aid-registry-details__command" text="Regenerate" tooltip="Refresh every registry and regenerate code for all of them, as Tools > AID > Regenerate Code does. The Console lists any problems." />
+		</ui:VisualElement>
+		<ui:HelpBox name="aid-registry-details__parse-error" class="aid-registry-details__notice aid-registry-details__notice--hidden" message-type="Error" text="This registry failed to parse. Its IDs are unknown until the errors below are fixed." />
+		<ui:HelpBox name="aid-registry-details__read-only" class="aid-registry-details__notice aid-registry-details__notice--hidden" message-type="Info" text="This registry is in a read-only package. AID never changes it or its generated files." />
+		<ui:Label class="aid-registry-details__heading" text="File" />
+		<ui:VisualElement class="aid-registry-details__row">
+			<ui:Label class="aid-registry-details__row-label" text="Path" />
+			<ui:Label name="aid-registry-details__path" class="aid-registry-details__row-value" />
+		</ui:VisualElement>
+		<ui:VisualElement name="aid-registry-details__parsed" class="aid-registry-details__parsed">
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Data GUID" tooltip="The registry identity stored in the file. Copies of a registry share it until they get a new identity." />
+				<ui:Label name="aid-registry-details__data-guid" class="aid-registry-details__row-value" />
+			</ui:VisualElement>
+			<ui:Label class="aid-registry-details__heading" text="Settings" />
+			<ui:Label name="aid-registry-details__settings-note" class="aid-registry-details__note aid-registry-details__note--hidden" />
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Namespace" tooltip="The default namespace of new base categories. Existing categories keep their namespaces; changing one is a category rename." />
+				<ui:Label name="aid-registry-details__namespace" class="aid-registry-details__row-value" />
+				<ui:TextField name="aid-registry-details__namespace-field" class="aid-registry-details__setting-field" tooltip="The default namespace of new base categories. Enter or leaving the field applies, Escape restores. Existing categories keep their namespaces." />
+			</ui:VisualElement>
+			<ui:VisualElement name="aid-registry-details__namespace-message" class="aid-registry-details__setting-message" />
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Target assembly" tooltip="The assembly that receives generated code. The folder assembly owns the folder of the .aid file." />
+				<ui:Label name="aid-registry-details__target-setting" class="aid-registry-details__row-value" />
+				<ui:DropdownField name="aid-registry-details__target-field" class="aid-registry-details__setting-field" tooltip="The assembly that receives generated code. Listed: assemblies that reference LazyRedpaw.AID and are not Editor-only. Generated files move with it." />
+			</ui:VisualElement>
+			<ui:VisualElement name="aid-registry-details__target-message" class="aid-registry-details__setting-message" />
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Code generation" tooltip="Off for data-only registries: their entries exist as data only. Turning it off deletes this registry's generated files; Undo regenerates them." />
+				<ui:Label name="aid-registry-details__code-generation" class="aid-registry-details__row-value" />
+				<ui:Toggle name="aid-registry-details__code-generation-field" class="aid-registry-details__setting-field" tooltip="Generate constants for this registry. Turning it off deletes its generated files; Undo regenerates them." />
+			</ui:VisualElement>
+			<ui:VisualElement name="aid-registry-details__code-generation-message" class="aid-registry-details__setting-message" />
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Include in build" tooltip="Registries included in the build are registered at runtime in players." />
+				<ui:Label name="aid-registry-details__include-in-build" class="aid-registry-details__row-value" />
+				<ui:Toggle name="aid-registry-details__include-in-build-field" class="aid-registry-details__setting-field" tooltip="Register this registry at runtime in players. The build list updates at the next refresh." />
+			</ui:VisualElement>
+			<ui:VisualElement name="aid-registry-details__include-in-build-message" class="aid-registry-details__setting-message" />
+			<ui:Label class="aid-registry-details__heading" text="Generated code" />
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Target assembly" />
+				<ui:Label name="aid-registry-details__target" class="aid-registry-details__row-value" />
+			</ui:VisualElement>
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Output folder" />
+				<ui:Label name="aid-registry-details__output-folder" class="aid-registry-details__row-value" />
+			</ui:VisualElement>
+			<ui:Button name="aid-registry-details__project-settings" class="aid-registry-details__link" text="Open Project Settings &gt; AID" tooltip="Output folders of target assemblies are set on the AID page of the Project Settings." />
+			<ui:Label class="aid-registry-details__heading" text="Contents" />
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Categories" />
+				<ui:Label name="aid-registry-details__categories" class="aid-registry-details__row-value" />
+			</ui:VisualElement>
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Extensions" />
+				<ui:Label name="aid-registry-details__extensions" class="aid-registry-details__row-value" />
+			</ui:VisualElement>
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Entries" />
+				<ui:Label name="aid-registry-details__entries" class="aid-registry-details__row-value" />
+			</ui:VisualElement>
+			<ui:VisualElement class="aid-registry-details__row">
+				<ui:Label class="aid-registry-details__row-label" text="Deleted" tooltip="Deleted IDs stay reserved and are never issued again. Turn on Show deleted to see them." />
+				<ui:Label name="aid-registry-details__deleted" class="aid-registry-details__row-value" />
+			</ui:VisualElement>
+			<ui:Label name="aid-registry-details__empty" class="aid-registry-details__note aid-registry-details__note--hidden" text="No categories in this registry yet. Use Add category in the toolbar to add one." />
+			<ui:Foldout name="aid-registry-details__reserved-aliases" class="aid-registry-details__foldout" value="false" view-data-key="aid-registry-details__reserved-aliases" />
+			<ui:Foldout name="aid-registry-details__reserved-class-names" class="aid-registry-details__foldout" value="false" view-data-key="aid-registry-details__reserved-class-names" />
+			<ui:Foldout name="aid-registry-details__orphan-tombstones" class="aid-registry-details__foldout" value="false" view-data-key="aid-registry-details__orphan-tombstones" />
+		</ui:VisualElement>
+		<ui:Label class="aid-registry-details__heading" text="Diagnostics" />
+		<ui:Label name="aid-registry-details__diagnostics-note" class="aid-registry-details__note" />
+		<ui:VisualElement name="aid-registry-details__diagnostics" class="aid-registry-details__diagnostics" />
+	</ui:ScrollView>
+</ui:UXML>

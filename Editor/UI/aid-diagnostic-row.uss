@@ -1,0 +1,37 @@
+.aid-diagnostic-row {
+	flex-direction: row;
+	align-items: flex-start;
+	padding-top: var(--aid-spacing);
+	padding-bottom: var(--aid-spacing);
+}
+
+.aid-diagnostic-row--clickable:hover {
+	background-color: var(--unity-colors-highlight-background-hover);
+}
+
+.aid-diagnostic-row__icon {
+	width: var(--aid-icon-size);
+	height: var(--aid-icon-size);
+	flex-shrink: 0;
+	margin-right: var(--aid-spacing);
+}
+
+.aid-diagnostic-row__body {
+	flex-grow: 1;
+	flex-shrink: 1;
+	flex-direction: column;
+}
+
+.aid-diagnostic-row__header {
+	white-space: normal;
+	-unity-font-style: bold;
+}
+
+.aid-diagnostic-row__message {
+	white-space: normal;
+}
+
+.aid-diagnostic-row__action {
+	flex-shrink: 0;
+	align-self: center;
+}

@@ -1,0 +1,24 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+	<Style src="aid-variables.uss" />
+	<Style src="aid-cleanup-window.uss" />
+	<Style src="aid-cleanup-item.uss" />
+	<ui:VisualElement class="aid-variables aid-cleanup-window">
+		<ui:Label name="aid-cleanup-window__title" class="aid-cleanup-window__title" />
+		<ui:HelpBox name="aid-cleanup-window__risk" class="aid-cleanup-window__risk" message-type="Warning" />
+		<ui:VisualElement class="aid-cleanup-window__section">
+			<ui:Label name="aid-cleanup-window__removable-heading" class="aid-cleanup-window__heading" tooltip="No code in the project uses these names. Checked names are removed from generated code and stay reserved." />
+			<ui:ListView name="aid-cleanup-window__removable" class="aid-cleanup-window__list" selection-type="None" virtualization-method="DynamicHeight" />
+			<ui:Label name="aid-cleanup-window__removable-empty" class="aid-cleanup-window__empty aid-cleanup-window__empty--hidden" />
+		</ui:VisualElement>
+		<ui:VisualElement class="aid-cleanup-window__section">
+			<ui:Label name="aid-cleanup-window__kept-heading" class="aid-cleanup-window__heading" tooltip="These names stay in generated code. Each row says why." />
+			<ui:ListView name="aid-cleanup-window__kept" class="aid-cleanup-window__list" selection-type="None" virtualization-method="DynamicHeight" />
+			<ui:Label name="aid-cleanup-window__kept-empty" class="aid-cleanup-window__empty aid-cleanup-window__empty--hidden" />
+		</ui:VisualElement>
+		<ui:VisualElement class="aid-cleanup-window__footer">
+			<ui:Label class="aid-cleanup-window__hint" text="Enter removes the checked names, Escape cancels. Double-click a reference to open the file." />
+			<ui:Button name="aid-cleanup-window__cancel" class="aid-cleanup-window__button" text="Cancel" tooltip="Close without changing anything. (Escape)" />
+			<ui:Button name="aid-cleanup-window__apply" class="aid-cleanup-window__button" />
+		</ui:VisualElement>
+	</ui:VisualElement>
+</ui:UXML>

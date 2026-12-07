@@ -1,0 +1,10 @@
+{
+	"name": "com.lazyredpaw.aid",
+	"displayName": "AID",
+	"version": "0.1.0",
+	"unity": "6000.6",
+	"author": {
+		"name": "Lazy Redpaw"
+	},
+	"description": "Stable ulong IDs paired with generated const aliases, picked in the Inspector through a dropdown."
+}

@@ -1,0 +1,26 @@
+.aid-id-field__input {
+	flex-direction: row;
+	align-items: center;
+}
+
+.aid-id-field__icon {
+	width: var(--aid-icon-size);
+	height: var(--aid-icon-size);
+	flex-shrink: 0;
+	margin-right: var(--aid-spacing);
+}
+
+.aid-id-field__icon--hidden {
+	display: none;
+}
+
+.aid-id-field__text {
+	flex-grow: 1;
+	flex-shrink: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.aid-id-field__arrow {
+	flex-shrink: 0;
+}

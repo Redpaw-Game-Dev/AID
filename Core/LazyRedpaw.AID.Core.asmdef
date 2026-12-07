@@ -1,0 +1,16 @@
+{
+	"name": "LazyRedpaw.AID.Core",
+	"rootNamespace": "LazyRedpaw.AID.Core",
+	"references": [],
+	"includePlatforms": [
+		"Editor"
+	],
+	"excludePlatforms": [],
+	"allowUnsafeCode": false,
+	"overrideReferences": false,
+	"precompiledReferences": [],
+	"autoReferenced": true,
+	"defineConstraints": [],
+	"versionDefines": [],
+	"noEngineReferences": true
+}

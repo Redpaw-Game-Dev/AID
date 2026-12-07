@@ -1,0 +1,34 @@
+.aid-project-settings {
+	padding-top: var(--aid-page-padding);
+	padding-right: var(--aid-page-padding);
+	padding-bottom: var(--aid-page-padding);
+	padding-left: var(--aid-page-padding);
+}
+
+.aid-project-settings__title {
+	font-size: var(--aid-title-font-size);
+	-unity-font-style: bold;
+	margin-bottom: var(--aid-spacing-large);
+}
+
+.aid-project-settings__description {
+	white-space: normal;
+	margin-bottom: var(--aid-spacing-large);
+}
+
+.aid-project-settings__empty {
+	margin-bottom: var(--aid-spacing-large);
+}
+
+.aid-project-settings__empty--hidden {
+	display: none;
+}
+
+.aid-project-settings__rows {
+	flex-direction: column;
+}
+
+.aid-project-settings__status {
+	white-space: normal;
+	margin-top: var(--aid-spacing-large);
+}

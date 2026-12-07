@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+	<ui:VisualElement name="aid-registry-tree__item" class="aid-registry-tree__item">
+		<ui:Label name="aid-registry-tree__label" class="aid-registry-tree__label" />
+		<ui:VisualElement name="aid-registry-tree__state" class="aid-registry-tree__state aid-registry-tree__state--hidden">
+			<ui:Image name="aid-registry-tree__state-icon" class="aid-registry-tree__state-icon" />
+			<ui:Label name="aid-registry-tree__state-text" class="aid-registry-tree__state-text" text="Deleted" />
+		</ui:VisualElement>
+		<ui:VisualElement name="aid-registry-tree__badge" class="aid-registry-tree__badge aid-registry-tree__badge--hidden">
+			<ui:Image name="aid-registry-tree__badge-icon" class="aid-registry-tree__badge-icon" />
+			<ui:Label name="aid-registry-tree__badge-count" class="aid-registry-tree__badge-count" />
+		</ui:VisualElement>
+	</ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,112 @@
+.aid-window {
+	flex-grow: 1;
+	flex-direction: column;
+	background-color: var(--unity-colors-window-background);
+}
+
+.aid-window__toolbar {
+	flex-shrink: 0;
+}
+
+.aid-window__action {
+	flex-shrink: 0;
+}
+
+.aid-window__toolbar-spacer {
+	flex-grow: 1;
+}
+
+.aid-window__history {
+	flex-shrink: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.aid-window__editor {
+	flex-shrink: 0;
+}
+
+.aid-window__vertical-split {
+	flex-grow: 1;
+}
+
+.aid-window__split {
+	min-height: var(--aid-pane-min-size);
+}
+
+.aid-window__tree-pane {
+	flex-grow: 1;
+	min-width: var(--aid-pane-min-size);
+}
+
+.aid-window__tree {
+	flex-grow: 1;
+}
+
+.aid-window__tree--hidden {
+	display: none;
+}
+
+.aid-window__tree-message {
+	white-space: normal;
+	margin-top: var(--aid-spacing-large);
+	margin-right: var(--aid-spacing-large);
+	margin-bottom: var(--aid-spacing-large);
+	margin-left: var(--aid-spacing-large);
+}
+
+.aid-window__tree-message--hidden {
+	display: none;
+}
+
+.aid-window__details {
+	flex-grow: 1;
+	min-width: var(--aid-pane-min-size);
+}
+
+.aid-window__details-message {
+	white-space: normal;
+	margin-top: var(--aid-spacing-large);
+	margin-right: var(--aid-spacing-large);
+	margin-bottom: var(--aid-spacing-large);
+	margin-left: var(--aid-spacing-large);
+}
+
+.aid-window__details-message--hidden {
+	display: none;
+}
+
+.aid-window__diagnostics {
+	flex-grow: 1;
+	min-height: var(--aid-diagnostics-min-height);
+}
+
+.aid-window__status {
+	flex-shrink: 0;
+	flex-direction: row;
+	align-items: center;
+	padding-top: var(--aid-spacing);
+	padding-right: var(--aid-spacing-large);
+	padding-bottom: var(--aid-spacing);
+	padding-left: var(--aid-spacing-large);
+	border-top-width: var(--aid-border-width);
+	border-top-color: var(--unity-colors-default-border);
+}
+
+.aid-window__status--hidden {
+	display: none;
+}
+
+.aid-window__status-text {
+	flex-grow: 1;
+	flex-shrink: 1;
+	white-space: normal;
+}
+
+.aid-window__discard-step {
+	flex-shrink: 0;
+}
+
+.aid-window__discard-step--hidden {
+	display: none;
+}

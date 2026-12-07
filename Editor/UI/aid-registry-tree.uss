@@ -1,0 +1,61 @@
+.aid-registry-tree__item {
+	flex-grow: 1;
+	flex-direction: row;
+	align-items: center;
+	overflow: hidden;
+}
+
+.aid-registry-tree__label {
+	flex-grow: 1;
+	flex-shrink: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	-unity-text-align: middle-left;
+}
+
+.aid-registry-tree__label--deleted {
+	-unity-font-style: italic;
+}
+
+.aid-registry-tree__state {
+	flex-shrink: 0;
+	flex-direction: row;
+	align-items: center;
+	margin-left: var(--aid-spacing);
+}
+
+.aid-registry-tree__state--hidden {
+	display: none;
+}
+
+.aid-registry-tree__state-icon {
+	width: var(--aid-icon-size);
+	height: var(--aid-icon-size);
+	flex-shrink: 0;
+}
+
+.aid-registry-tree__state-text {
+	-unity-text-align: middle-left;
+}
+
+.aid-registry-tree__badge {
+	flex-shrink: 0;
+	flex-direction: row;
+	align-items: center;
+	margin-left: var(--aid-spacing);
+	margin-right: var(--aid-spacing);
+}
+
+.aid-registry-tree__badge--hidden {
+	display: none;
+}
+
+.aid-registry-tree__badge-icon {
+	width: var(--aid-icon-size);
+	height: var(--aid-icon-size);
+	flex-shrink: 0;
+}
+
+.aid-registry-tree__badge-count {
+	-unity-text-align: middle-left;
+}

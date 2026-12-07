@@ -1,0 +1,66 @@
+.aid-diagnostics {
+	flex-grow: 1;
+	flex-direction: column;
+}
+
+.aid-diagnostics__toolbar {
+	flex-shrink: 0;
+}
+
+.aid-diagnostics__search {
+	flex-grow: 0;
+	flex-shrink: 1;
+	min-width: var(--aid-pane-min-size);
+}
+
+.aid-diagnostics__spacer {
+	flex-grow: 1;
+}
+
+.aid-diagnostics__note {
+	flex-shrink: 0;
+	white-space: normal;
+	margin-top: var(--aid-spacing);
+	margin-right: var(--aid-spacing-large);
+	margin-bottom: var(--aid-spacing);
+	margin-left: var(--aid-spacing-large);
+}
+
+.aid-diagnostics__note--hidden {
+	display: none;
+}
+
+.aid-diagnostics__list {
+	flex-grow: 1;
+}
+
+.aid-diagnostics__list--hidden {
+	display: none;
+}
+
+.aid-diagnostics__message {
+	white-space: normal;
+	margin-top: var(--aid-spacing-large);
+	margin-right: var(--aid-spacing-large);
+	margin-bottom: var(--aid-spacing-large);
+	margin-left: var(--aid-spacing-large);
+}
+
+.aid-diagnostics__message--hidden {
+	display: none;
+}
+
+.aid-diagnostics__cell {
+	flex-grow: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	-unity-text-align: middle-left;
+	padding-left: var(--aid-spacing);
+}
+
+.aid-diagnostics__icon {
+	width: var(--aid-icon-size);
+	height: var(--aid-icon-size);
+	align-self: center;
+	margin-left: var(--aid-spacing);
+}

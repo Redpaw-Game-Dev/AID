@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+	<ui:VisualElement name="aid-cleanup-item" class="aid-cleanup-item">
+		<ui:Toggle name="aid-cleanup-item__check" class="aid-cleanup-item__check" />
+		<ui:VisualElement class="aid-cleanup-item__body">
+			<ui:Label name="aid-cleanup-item__description" class="aid-cleanup-item__description" />
+			<ui:Label name="aid-cleanup-item__detail" class="aid-cleanup-item__detail" />
+			<ui:VisualElement name="aid-cleanup-item__warning" class="aid-cleanup-item__warning aid-cleanup-item__warning--hidden">
+				<ui:Image name="aid-cleanup-item__warning-icon" class="aid-cleanup-item__warning-icon" />
+				<ui:Label class="aid-cleanup-item__warning-text" text="Runtime lookups with these strings stop resolving:" />
+			</ui:VisualElement>
+			<ui:VisualElement name="aid-cleanup-item__references" class="aid-cleanup-item__references" />
+			<ui:Button name="aid-cleanup-item__more" class="aid-cleanup-item__more aid-cleanup-item__more--hidden" />
+		</ui:VisualElement>
+	</ui:VisualElement>
+</ui:UXML>

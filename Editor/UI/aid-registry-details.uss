@@ -1,0 +1,109 @@
+.aid-registry-details {
+	flex-grow: 1;
+	padding-top: var(--aid-spacing-large);
+	padding-right: var(--aid-spacing-large);
+	padding-bottom: var(--aid-spacing-large);
+	padding-left: var(--aid-spacing-large);
+}
+
+.aid-registry-details--hidden {
+	display: none;
+}
+
+.aid-registry-details__title {
+	font-size: var(--aid-heading-font-size);
+	-unity-font-style: bold;
+	white-space: normal;
+	margin-bottom: var(--aid-spacing);
+}
+
+.aid-registry-details__commands {
+	flex-direction: row;
+	flex-wrap: wrap;
+	margin-bottom: var(--aid-spacing);
+}
+
+.aid-registry-details__command {
+	margin-left: 0;
+	margin-right: var(--aid-spacing);
+}
+
+.aid-registry-details__notice {
+	margin-top: var(--aid-spacing);
+	margin-bottom: var(--aid-spacing);
+}
+
+.aid-registry-details__notice--hidden {
+	display: none;
+}
+
+.aid-registry-details__heading {
+	-unity-font-style: bold;
+	margin-top: var(--aid-spacing-large);
+	margin-bottom: var(--aid-spacing);
+}
+
+.aid-registry-details__note {
+	white-space: normal;
+	margin-bottom: var(--aid-spacing);
+}
+
+.aid-registry-details__note--hidden {
+	display: none;
+}
+
+.aid-registry-details__row {
+	flex-direction: row;
+}
+
+.aid-registry-details__row-label {
+	flex-shrink: 0;
+	width: var(--aid-details-label-width);
+}
+
+.aid-registry-details__row-value {
+	flex-grow: 1;
+	flex-shrink: 1;
+	white-space: normal;
+}
+
+.aid-registry-details__row-value--hidden {
+	display: none;
+}
+
+.aid-registry-details__setting-field {
+	flex-grow: 1;
+	flex-shrink: 1;
+	margin-left: 0;
+	margin-right: 0;
+}
+
+.aid-registry-details__setting-field--hidden {
+	display: none;
+}
+
+.aid-registry-details__parsed--hidden {
+	display: none;
+}
+
+.aid-registry-details__link {
+	align-self: flex-start;
+	margin-left: 0;
+	margin-top: var(--aid-spacing);
+}
+
+.aid-registry-details__foldout {
+	margin-top: var(--aid-spacing);
+}
+
+.aid-registry-details__foldout--hidden {
+	display: none;
+}
+
+.aid-registry-details__list-item {
+	white-space: normal;
+}
+
+.aid-registry-details__diagnostics {
+	flex-direction: column;
+}

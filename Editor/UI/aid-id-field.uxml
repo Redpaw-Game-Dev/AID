@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+	<Style src="aid-variables.uss" />
+	<Style src="aid-id-field.uss" />
+	<ui:Image name="aid-id-field__icon" class="aid-id-field__icon aid-id-field__icon--hidden" />
+	<ui:Label name="aid-id-field__text" class="aid-id-field__text unity-base-popup-field__text" />
+	<ui:VisualElement name="aid-id-field__arrow" class="aid-id-field__arrow unity-base-popup-field__arrow" />
+</ui:UXML>

@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+	<ui:VisualElement name="aid-name-editor" class="aid-name-editor aid-name-editor--hidden">
+		<ui:Label name="aid-name-editor__title" class="aid-name-editor__title" />
+		<ui:VisualElement name="aid-name-editor__base-row" class="aid-name-editor__base-row aid-name-editor__base-row--hidden">
+			<ui:Label class="aid-name-editor__base-label" text="Base category" tooltip="The category of another registry that this extension adds entries to. Categories of read-only registries can be extended too." />
+			<ui:Button name="aid-name-editor__base" class="aid-name-editor__base" tooltip="Choose the base category from the categories of other registries." />
+		</ui:VisualElement>
+		<ui:TextField name="aid-name-editor__namespace" class="aid-name-editor__field" label="Namespace" tooltip="The namespace of the generated class." />
+		<ui:Label name="aid-name-editor__namespace-text" class="aid-name-editor__namespace-text aid-name-editor__namespace-text--hidden" tooltip="An extension always uses the namespace of its base category." />
+		<ui:VisualElement name="aid-name-editor__namespace-message" class="aid-name-editor__message" />
+		<ui:TextField name="aid-name-editor__name" class="aid-name-editor__field" />
+		<ui:Label name="aid-name-editor__form" class="aid-name-editor__form aid-name-editor__form--hidden" tooltip="The base class name makes a partial part of the base class in its assembly; any other name makes a derived class." />
+		<ui:VisualElement name="aid-name-editor__name-message" class="aid-name-editor__message" />
+		<ui:VisualElement name="aid-name-editor__refusal" class="aid-name-editor__message" />
+		<ui:VisualElement class="aid-name-editor__footer">
+			<ui:Label class="aid-name-editor__hint" text="Enter applies, Escape cancels." />
+			<ui:Button name="aid-name-editor__cancel" class="aid-name-editor__button" text="Cancel" tooltip="Discard the edit. Nothing changes. (Escape)" />
+			<ui:Button name="aid-name-editor__apply" class="aid-name-editor__button" text="Apply" />
+		</ui:VisualElement>
+	</ui:VisualElement>
+</ui:UXML>

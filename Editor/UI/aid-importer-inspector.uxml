@@ -1,0 +1,58 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+	<Style src="aid-variables.uss" />
+	<Style src="aid-importer-inspector.uss" />
+	<Style src="aid-diagnostic-row.uss" />
+	<ui:VisualElement name="aid-importer-inspector" class="aid-variables aid-importer-inspector">
+		<ui:HelpBox name="aid-importer-inspector__note" class="aid-importer-inspector__note aid-importer-inspector__note--hidden" message-type="Info" />
+		<ui:VisualElement name="aid-importer-inspector__content" class="aid-importer-inspector__content">
+			<ui:Button name="aid-importer-inspector__open" class="aid-importer-inspector__open" text="Open in AID window" tooltip="Open the AID window and select this registry." />
+			<ui:HelpBox name="aid-importer-inspector__parse-error" class="aid-importer-inspector__notice aid-importer-inspector__notice--hidden" message-type="Error" text="This registry failed to parse. Its IDs are unknown until the errors below are fixed." />
+			<ui:HelpBox name="aid-importer-inspector__read-only" class="aid-importer-inspector__notice aid-importer-inspector__notice--hidden" message-type="Info" text="This registry is in a read-only package. AID never changes it or its generated files." />
+			<ui:VisualElement name="aid-importer-inspector__parsed" class="aid-importer-inspector__parsed">
+				<ui:VisualElement class="aid-importer-inspector__row">
+					<ui:Label class="aid-importer-inspector__row-label" text="Data GUID" />
+					<ui:Label name="aid-importer-inspector__data-guid" class="aid-importer-inspector__row-value" />
+				</ui:VisualElement>
+				<ui:Label class="aid-importer-inspector__heading" text="Settings" />
+				<ui:Label class="aid-importer-inspector__note-text" text="Settings are read-only here. Edit them in the .aid file." />
+				<ui:VisualElement class="aid-importer-inspector__row">
+					<ui:Label class="aid-importer-inspector__row-label" text="Namespace" />
+					<ui:Label name="aid-importer-inspector__namespace" class="aid-importer-inspector__row-value" />
+				</ui:VisualElement>
+				<ui:VisualElement class="aid-importer-inspector__row">
+					<ui:Label class="aid-importer-inspector__row-label" text="Target assembly" />
+					<ui:Label name="aid-importer-inspector__target" class="aid-importer-inspector__row-value" />
+				</ui:VisualElement>
+				<ui:VisualElement class="aid-importer-inspector__row">
+					<ui:Label class="aid-importer-inspector__row-label" text="Code generation" />
+					<ui:Label name="aid-importer-inspector__code-generation" class="aid-importer-inspector__row-value" />
+				</ui:VisualElement>
+				<ui:VisualElement class="aid-importer-inspector__row">
+					<ui:Label class="aid-importer-inspector__row-label" text="Include in build" />
+					<ui:Label name="aid-importer-inspector__include-in-build" class="aid-importer-inspector__row-value" />
+				</ui:VisualElement>
+				<ui:Label class="aid-importer-inspector__heading" text="Contents" />
+				<ui:VisualElement class="aid-importer-inspector__row">
+					<ui:Label class="aid-importer-inspector__row-label" text="Categories" />
+					<ui:Label name="aid-importer-inspector__categories" class="aid-importer-inspector__row-value" />
+				</ui:VisualElement>
+				<ui:VisualElement class="aid-importer-inspector__row">
+					<ui:Label class="aid-importer-inspector__row-label" text="Extensions" />
+					<ui:Label name="aid-importer-inspector__extensions" class="aid-importer-inspector__row-value" />
+				</ui:VisualElement>
+				<ui:VisualElement class="aid-importer-inspector__row">
+					<ui:Label class="aid-importer-inspector__row-label" text="Entries" />
+					<ui:Label name="aid-importer-inspector__entries" class="aid-importer-inspector__row-value" />
+				</ui:VisualElement>
+				<ui:VisualElement class="aid-importer-inspector__row">
+					<ui:Label class="aid-importer-inspector__row-label" text="Deleted" tooltip="Deleted IDs stay reserved and are never issued again." />
+					<ui:Label name="aid-importer-inspector__deleted" class="aid-importer-inspector__row-value" />
+				</ui:VisualElement>
+			</ui:VisualElement>
+			<ui:Label class="aid-importer-inspector__heading" text="Diagnostics" />
+			<ui:Label name="aid-importer-inspector__diagnostics-note" class="aid-importer-inspector__note-text" />
+			<ui:VisualElement name="aid-importer-inspector__diagnostics" class="aid-importer-inspector__diagnostics" />
+			<ui:Label name="aid-importer-inspector__status" class="aid-importer-inspector__status aid-importer-inspector__status--hidden" />
+		</ui:VisualElement>
+	</ui:VisualElement>
+</ui:UXML>

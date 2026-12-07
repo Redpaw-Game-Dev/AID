@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+	<Style src="aid-variables.uss" />
+	<Style src="aid-project-settings.uss" />
+	<ui:VisualElement class="aid-variables aid-project-settings">
+		<ui:Label text="AID" class="aid-project-settings__title" />
+		<ui:Label text="Output folders for generated code. AID generates constants only into assemblies that have an output folder; there is no default." class="aid-project-settings__description" />
+		<ui:HelpBox name="aid-project-settings__empty" class="aid-project-settings__empty" message-type="Info" text="No assemblies need an output folder yet. Add a registry (.aid file) and its target assembly appears here." />
+		<ui:VisualElement name="aid-project-settings__rows" class="aid-project-settings__rows" />
+		<ui:Label name="aid-project-settings__status" class="aid-project-settings__status" />
+	</ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,14 @@
+.aid-variables {
+	--aid-spacing: 4px;
+	--aid-spacing-large: 8px;
+	--aid-page-padding: 10px;
+	--aid-title-font-size: 19px;
+	--aid-heading-font-size: 14px;
+	--aid-icon-size: 16px;
+	--aid-picker-item-indent: 12px;
+	--aid-details-label-width: 150px;
+	--aid-name-editor-label-width: 120px;
+	--aid-pane-min-size: 120px;
+	--aid-diagnostics-min-height: 80px;
+	--aid-border-width: 1px;
+}

@@ -1,0 +1,35 @@
+namespace LazyRedpaw.AID.Core
+{
+	internal enum OperationRefusal
+	{
+		None,
+		RegistryNotFound,
+		RegistryNotParsed,
+		RegistryReadOnly,
+		RegistryExists,
+		UnparsedRegistries,
+		CategoryNotFound,
+		EntryNotFound,
+		NameUnchanged,
+		ExtensionReadOnly,
+		CaseOnlyRenameWithGeneratedCode,
+		NewErrors,
+		FileChangedOnDisk,
+		FileExists,
+		PreviewOutdated,
+		NothingToUndo,
+		NothingToRedo,
+		HistoryFilesChanged,
+		SettingsUnchanged,
+		CodeRewriteBlocked,
+		Canceled,
+		NothingToCleanUp,
+		ReservedNameReadOnly,
+		ReservedNameHasObsoleteCode,
+		CategoryHasExtensions,
+		RegistryHasExtensions,
+		BaseCategoryNotFound,
+		CategoryAlreadyContributed,
+		FormChangeNotConfirmed
+	}
+}

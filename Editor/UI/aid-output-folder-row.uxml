@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+	<Style src="aid-output-folder-row.uss" />
+	<ui:VisualElement class="aid-output-folder-row">
+		<ui:VisualElement class="aid-output-folder-row__line">
+			<ui:TextField name="aid-output-folder-row__folder" class="aid-output-folder-row__folder" is-delayed="true" />
+			<ui:Button name="aid-output-folder-row__browse" class="aid-output-folder-row__browse" text="Browse..." tooltip="Choose the output folder in a folder dialog." />
+			<ui:Button name="aid-output-folder-row__clear" class="aid-output-folder-row__clear" text="Clear" tooltip="Remove the output folder. AID stops generating code for this assembly; generated files stay." />
+		</ui:VisualElement>
+		<ui:HelpBox name="aid-output-folder-row__message" class="aid-output-folder-row__message aid-output-folder-row__message--hidden" />
+	</ui:VisualElement>
+</ui:UXML>
